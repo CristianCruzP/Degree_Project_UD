@@ -1,0 +1,34 @@
+# --- Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Editores
+.vscode/
+.idea/
+
+# ---------------------------------------------------------------------------
+# Qué se versiona y qué no
+#
+# Los datos originales (bronze) SÍ van al repositorio: pesan 7 MB y sin ellos el
+# proyecto no es reproducible. Las capas silver y gold también, porque son pequeñas
+# y permiten revisar los cuadernos sin correr el pipeline completo.
+#
+# Lo que no se versiona son los pesos de las redes, que se regeneran con
+# `python run_pipeline.py` y pesan bastante más.
+# ---------------------------------------------------------------------------
+models/trained_models/*.keras
+models/trained_models/*.h5
+reports/predicciones.npz
+
+# Registros de la plataforma: se generan al usarla
+logs/

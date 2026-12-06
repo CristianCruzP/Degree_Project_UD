@@ -1,0 +1,27 @@
+# Predicción de sequías con LSTM · El Espinal, Tolima
+# Probado con Python 3.13 en Windows.
+#
+#   pip install -r requirements.txt
+
+# --- manejo de datos y cálculo
+numpy>=1.26
+pandas>=2.2
+scipy>=1.13
+
+# --- modelos
+scikit-learn>=1.5
+tensorflow>=2.16          # en Windows corre en CPU; para GPU se necesita WSL2
+
+# --- figuras
+matplotlib>=3.8
+
+# --- plataforma web
+flask>=3.0
+
+# --- cuadernos
+jupyter>=1.0
+nbformat>=5.10
+nbconvert>=7.16
+
+# --- pruebas
+pytest>=8.0
