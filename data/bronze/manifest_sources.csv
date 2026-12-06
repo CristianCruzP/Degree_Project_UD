@@ -1,0 +1,17 @@
+archivo,entidad,fuente,variable,periodo_inicio,periodo_fin,registros,tamano_kb,sha256_16,nota
+precipitacion/precipitacion_diaria_1967_1980.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion,1967-05-01,1980-11-30,4633,510.5,f6cc0c13cabd1c62,Descarga manual por tramos de años
+precipitacion/precipitacion_diaria_1980_1999.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion,1980-01-01,1999-12-31,6753,742.5,a1550078df0e8668,Descarga manual por tramos de años
+precipitacion/precipitacion_diaria_2000_2026.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion,2000-01-01,2026-08-30,10845,1202.3,585691ecbcfa2b3b,Descarga manual por tramos de años
+precipitacion/precipitacion_mensual_1965_2000.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion,1965-01-01,2000-12-01,399,42.6,72f944717cb84d22,Descarga manual por tramos de años
+precipitacion/precipitacion_mensual_2001_2026.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion,2001-01-01,2026-08-01,292,31.2,2a0f1cf7793b1a1e,Descarga manual por tramos de años
+precipitacion_vecinas/farca_1951_1970.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion vecinas,1951-02-01,1959-08-31,2426,284.8,da9234969d505692,Estaciones vecinas evaluadas para imputación
+precipitacion_vecinas/farca_1971_1990.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion vecinas,1980-09-01,1990-12-31,3306,387.9,adf1721db7522595,Estaciones vecinas evaluadas para imputación
+precipitacion_vecinas/farca_1991_2000.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion vecinas,1991-01-01,2000-02-29,2532,297.1,c9551f3813ebd0aa,Estaciones vecinas evaluadas para imputación
+precipitacion_vecinas/nataima_1971_2000.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion vecinas,1971-08-01,1990-12-31,7063,812.6,7230f29ba351c9e5,Estaciones vecinas evaluadas para imputación
+precipitacion_vecinas/nataima_1991_2010.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),precipitacion vecinas,1991-01-01,2010-11-30,7241,832.4,73a7de875ddbb61b,Estaciones vecinas evaluadas para imputación
+temperatura/temperatura_maxima_2000_2026.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),temperatura,2000-01-02,2026-08-31,8473,886.2,e71d2523fe27eb64,Descarga manual
+temperatura/temperatura_minima_2000_2026.csv,IDEAM,Portal DHIME (http://dhime.ideam.gov.co),temperatura,2000-01-01,2026-09-01,6505,679.4,4d376cb054ab20da,Descarga manual
+enso/oni.csv,NOAA,"Climate Prediction Center, índice ONI",enso,1966-01-01,2026-07-01,727,21.0,239da156b8bb975b,Tabla pública del CPC
+agricultura/eva_base_agricola_2019_2025.csv,MADR / DANE,Agronet (EVA) y TerriData,agricultura,,,152,29.9,34e34c860d013390,"Contexto agrícola del municipio, no entra al modelo"
+agricultura/eva_municipal_2026.csv,MADR / DANE,Agronet (EVA) y TerriData,agricultura,,,180,28.6,98c1db0ccf85ee8b,"Contexto agrícola del municipio, no entra al modelo"
+agricultura/terridata_espinal.xlsx,MADR / DANE,Agronet (EVA) y TerriData,agricultura,,,,289.0,3f5c625659d51e01,"Contexto agrícola del municipio, no entra al modelo"
