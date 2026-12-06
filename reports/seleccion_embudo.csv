@@ -1,0 +1,20 @@
+clave,variable,familia,decision,motivo,0 referencia,1 disponibilidad,2 redundancia,3 informacion nueva,4 anticipacion,5 aporte,regla (a)
+spi3,SPI-3 del mes actual,Precipitación,entra,Paso 0: es la línea base de comparación,si: línea base,,,,,,
+spi1,SPI-1 del mes actual,Precipitación,entra,Paso 5: reduce el error +2.5 % en el año y +7.0 % en la temporada seca,,si: 100.0 %,si: no repite,si: parcial +0.241 (p = 0.000),no: r = -0.001 (p = 0.9846),si: +2.5 % año / +7.0 % seca (sobre persistencia),
+spi1_anterior,SPI-1 del mes anterior,Precipitación,entra,Paso 5: reduce el error +3.2 % en el año y +11.4 % en la temporada seca,,si: 100.0 %,si: no repite,si: parcial +0.338 (p = 0.000),no: r = +0.037 (p = 0.5150),si: +3.2 % año / +11.4 % seca (sobre persistencia),
+precipitacion_mm,Acumulado mensual (mm),Precipitación,entra,Paso 5: reduce el error +1.4 % en el año y +2.1 % en la temporada seca,,si: 100.0 %,si: no repite,si: parcial +0.177 (p = 0.002),no: r = +0.035 (p = 0.5423),si: +1.4 % año / +2.1 % seca (sobre persistencia),
+precipitacion_anterior,Precipitación del mes anterior,Precipitación,entra,Paso 5: reduce el error +3.7 % en el año y +5.0 % en la temporada seca,,si: 100.0 %,si: no repite,si: parcial +0.256 (p = 0.000),no: r = +0.038 (p = 0.5052),si: +3.7 % año / +5.0 % seca (sobre persistencia),
+spi6,SPI-6 del mes actual,Precipitación,no,"Paso 3: descontando el SPI-3 no queda información (parcial +0.046, p = 0.450)",,si: 89.9 %,si: no repite,no: parcial +0.046 (p = 0.450),,,
+spi12,SPI-12 del mes actual,Precipitación,no,Paso 1: dato en 76.6 % de los pares (mínimo 80 %),,no: 76.6 %,,,,,
+dias_con_lluvia,Días con lluvia,Intramensual,prueba,"Paso 5: sobre el núcleo no reduce el error (-0.1 % año / -0.3 % seca) · Regla (b): la exige el OE1, se prueba en el modelo no lineal",,si: 99.7 %,si: no repite,si: parcial +0.120 (p = 0.036),no: r = +0.056 (p = 0.3255),no: -0.1 % año / -0.3 % seca (sobre el núcleo),
+dias_secos_consecutivos,Días secos consecutivos,Intramensual,prueba,"Paso 3: descontando el SPI-3 no queda información (parcial -0.091, p = 0.111) · Regla (b): la exige el OE1, se prueba en el modelo no lineal",,si: 99.7 %,si: no repite,no: parcial -0.091 (p = 0.111),,,
+intensidad_maxima,Intensidad máxima diaria,Intramensual,prueba,"Paso 5: sobre el núcleo no reduce el error (-0.1 % año / +0.0 % seca) · Regla (b): la exige el OE1, se prueba en el modelo no lineal",,si: 99.7 %,si: no repite,si: parcial +0.124 (p = 0.030),no: r = -0.002 (p = 0.9759),no: -0.1 % año / +0.0 % seca (sobre el núcleo),
+intensidad_media,Intensidad media diaria,Intramensual,no,Paso 5: sobre el núcleo no reduce el error (-0.2 % año / -0.6 % seca),,si: 99.7 %,si: no repite,si: parcial +0.141 (p = 0.014),no: r = -0.016 (p = 0.7847),no: -0.2 % año / -0.6 % seca (sobre el núcleo),
+fraccion_dias_secos,Fracción de días secos,Intramensual,no,Paso 2: repite a «Días con lluvia» (r = -0.998),,si: 99.7 %,no: r = -0.998 con Días con lluvia,,,,
+oni,ONI (término plano),Exógena,entra,Regla (a): componente necesario de «ONI × temporada seca»,,si: 100.0 %,si: no repite,no: parcial +0.024 (p = 0.676),,,si: componente de ONI × temporada seca
+temporada_seca,Indicador de temporada seca,Calendario,entra,Regla (a): componente necesario de «ONI × temporada seca»,,si: 100.0 %,si: no repite,no: parcial +0.012 (p = 0.837),,,si: componente de ONI × temporada seca
+oni_x_seca,ONI × temporada seca,Exógena,entra,"Paso 4: anticipa el mes que aún no ocurre (r = -0.232, p = 0.0000)",,si: 100.0 %,si: no repite,si: parcial -0.187 (p = 0.001),si: r = -0.232 (p = 0.0000),,
+mes_ciclico,Mes del año (codificación cíclica),Calendario,no,"Paso 3: descontando el SPI-3 no queda información (parcial -0.004, p = 0.941)",,si: 100.0 %,si: no repite,no: parcial -0.004 (p = 0.941),,,
+tmax_media,Anomalía de temperatura máxima,Temperatura,no,Paso 1: dato en 74.0 % de los pares (mínimo 80 %),,no: 74.0 %,,,,,
+tmin_media,Anomalía de temperatura mínima,Temperatura,no,Paso 1: dato en 51.3 % de los pares (mínimo 80 %),,no: 51.3 %,,,,,
+etp_mm,Evapotranspiración potencial,Temperatura,no,Paso 1: dato en 45.8 % de los pares (mínimo 80 %),,no: 45.8 %,,,,,

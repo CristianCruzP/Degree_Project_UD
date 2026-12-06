@@ -1,0 +1,9 @@
+modelo,RMSE,recall_%,precision_%,F1,AUC,Brier,avisos,detectadas,supera_persistencia
+Persistencia,0.667,50.0,50.0,0.5,0.861,,8,4 de 8,False
+Compositiva,0.479,37.5,60.0,0.462,0.903,,5,3 de 8,False
+Regresión con todas las variables,0.493,37.5,42.9,0.4,0.908,,7,3 de 8,False
+Bosque aleatorio,0.54,62.5,38.5,0.476,0.922,,13,5 de 8,False
+LSTM directa (promedio de redes),0.603,37.5,30.0,0.333,0.872,,10,3 de 8,False
+Climatología (lluvia mínima),,75.0,46.2,0.571,0.911,0.0917,13,6 de 8,True
+Conteo de años (lluvia mínima),,75.0,54.5,0.632,0.917,0.0877,11,6 de 8,True
+LSTM (lluvia mínima),,75.0,46.2,0.571,0.908,0.094,13,6 de 8,True

@@ -1,0 +1,6 @@
+entrenamiento,RMSE,recall_%,precision_%,F1,avisos,detectadas
+semilla 20260912,0.725,46.4,30.2,0.366,43,13 de 28
+semilla 7,0.748,57.1,30.8,0.4,52,16 de 28
+semilla 123,0.733,39.3,28.9,0.333,38,11 de 28
+semilla 2026,0.772,46.4,27.7,0.347,47,13 de 28
+PROMEDIO de 4 redes,0.732,46.4,27.7,0.347,47,13 de 28

@@ -1,0 +1,6 @@
+entrenamiento,recall_%,precision_%,F1,AUC,Brier,avisos,detectadas
+semilla 20260912,60.7,50.0,0.548,0.867,0.1082,34,17 de 28
+semilla 7,57.1,48.5,0.525,0.859,0.1111,33,16 de 28
+semilla 123,60.7,48.6,0.54,0.866,0.1143,35,17 de 28
+semilla 2026,57.1,48.5,0.525,0.865,0.1082,33,16 de 28
+PROMEDIO de 4 redes,60.7,48.6,0.54,0.864,0.1098,35,17 de 28
