@@ -1,0 +1,19 @@
+chequeo,resultado,estado,detalle
+Cobertura de la lluvia diaria,"10,463 de 10,956 días (95.5 %)",ok,Se espera al menos 90 %
+Meses utilizables,344 de 360,ok,Meses con lluvia por registro diario o total oficial
+"Meses de origen ""diaria""",340,ok,
+"Meses de origen ""sin dato""",16,ok,
+"Meses de origen ""oficial""",4,ok,
+Rango válido: precipitacion_diaria,"0 valores fuera de [0, 300]",ok,Observado entre 0.0 y 136.0
+Rango válido: precipitacion_mensual,"0 valores fuera de [0, 1200]",ok,Observado entre 0.0 y 600.0
+Rango válido: temperatura_maxima,"0 valores fuera de [15, 45]",ok,Observado entre 23.4 y 39.8
+Rango válido: temperatura_minima,"0 valores fuera de [5, 35]",ok,Observado entre 16.0 y 27.2
+Rango válido: oni,"0 valores fuera de [-3.5, 3.5]",ok,Observado entre -2.04 y 2.59
+Coherencia de la temperatura,0 días con máxima ≤ mínima,ok,"Sobre 6,342 días con ambas medidas"
+Fechas repetidas en lluvia diaria,0,ok,
+Fechas repetidas en lluvia mensual,0,ok,
+Fechas repetidas en temperatura,0,ok,
+Fechas repetidas en ONI,0,ok,
+Días sin dato en la ventana,493,ok,8 tramos de 30 días o más
+Vacío más largo,122 días,ok,De 2016-03-01 a 2016-06-30
+Días de lluvia extrema,103 por encima del P99 (60.0 mm),ok,"Máximo observado 136.0 mm, se conservan por ser plausibles"

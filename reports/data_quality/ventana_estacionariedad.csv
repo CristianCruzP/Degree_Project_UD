@@ -1,0 +1,2 @@
+lluvia_anual_antes_mm,lluvia_anual_despues_mm,anios_antes,anios_despues,p_welch,p_mann_whitney,enos_r_antes,enos_n_antes,enos_r_despues,enos_n_despues,p_diferencia_enos
+1410,1467,20,20,0.507,0.441,-0.276,107,-0.531,112,0.025
