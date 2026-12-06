@@ -1,0 +1,47 @@
+{
+ "estacion": {
+  "codigo": 21215080,
+  "nombre": "CHICORAL",
+  "municipio": "El Espinal, Tolima",
+  "latitud": 4.231528
+ },
+ "ventana_de_trabajo": {
+  "inicio": "1996-09",
+  "fin": "2026-08",
+  "razon": "La relación entre El Niño y la sequía de mitad de año cambió de forma significativa (p = 0,025) entre los dos tramos de treinta años del registro"
+ },
+ "objetivo": {
+  "definicion": "SPI-3 del mes siguiente <= -1.0",
+  "horizonte": "1 mes",
+  "tipo": "binario con probabilidad",
+  "meses_con_objetivo": 261,
+  "meses_en_sequia": 40,
+  "proporcion_sequia": 0.153
+ },
+ "variables_de_entrada": [
+  "spi3",
+  "spi1",
+  "spi1_anterior",
+  "oni",
+  "temporada_seca",
+  "oni_x_seca"
+ ],
+ "forma_del_tensor": {
+  "ejemplos": 261,
+  "pasos": 6,
+  "variables": 6
+ },
+ "evaluacion": {
+  "esquema": "validación cruzada expansiva",
+  "pliegues": 8,
+  "primer_tramo_solo_entrenamiento": 0.4,
+  "meses_evaluados": 157,
+  "sequias_evaluadas": 28
+ },
+ "escalado": "media y desviación del tramo de entrenamiento de cada pliegue",
+ "archivos": [
+  "dataset_lstm_mensual.csv",
+  "dataset_lstm.npz",
+  "train_validation_test_dates.csv"
+ ]
+}
