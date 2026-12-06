@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alerta de Sequía El Espinal</title>
+  <meta name="description" content="Aviso mensual de sequía para los productores de El Espinal, Tolima.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <div class="contenedor">
+      <p class="sobretitulo">Aviso de sequía para productores</p>
+      <h1>El Espinal, Tolima</h1>
+      <p class="fuente" id="fuente">Cargando…</p>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <!-- 1. El aviso -->
+    <section class="alerta" id="alerta" aria-live="polite">
+      <p class="pregunta" id="pregunta">¿Viene un mes seco?</p>
+      <div class="alerta-cabeza">
+        <span class="nivel" id="nivel">…</span>
+      </div>
+      <div class="probabilidad" id="probabilidad" hidden>
+        <div class="prob-cifra">
+          <span id="prob-pct" class="prob-pct">…</span>
+          <span class="prob-etiqueta">de probabilidad de sequía</span>
+        </div>
+        <div class="prob-puntos" id="prob-puntos" aria-hidden="true"></div>
+      </div>
+      <h2 id="titular" class="titular">Consultando el aviso</h2>
+      <h3 class="por-que">¿Por qué?</h3>
+      <ul id="razones" class="razones"></ul>
+      <p id="nota-datos" class="nota-datos" hidden></p>
+    </section>
+
+    <!-- 2. Qué hacer -->
+    <section class="bloque">
+      <h2>Qué puede hacer</h2>
+      <ul id="rec-productores" class="acciones"></ul>
+      <details class="plegable">
+        <summary>Recomendaciones para el distrito de riego</summary>
+        <ul id="rec-distrito"></ul>
+      </details>
+    </section>
+
+    <!-- 3. Lluvia reciente -->
+    <section class="bloque">
+      <h2>¿Cuánto ha llovido?</h2>
+      <p class="pequeno">Lluvia de cada mes en el último año. La raya muestra lo que normalmente llueve ese mes.</p>
+      <div class="leyenda">
+        <span><i class="muestra barra-normal"></i>Llovió lo normal o más</span>
+        <span><i class="muestra barra-baja"></i>Llovió menos de lo normal</span>
+        <span><i class="muestra raya"></i>Lo normal</span>
+      </div>
+      <div class="grafica" id="grafica-lluvia"></div>
+    </section>
+
+    <!-- 4. Confianza -->
+    <section class="bloque">
+      <h2>¿Qué tanto le puedo creer?</h2>
+      <p id="confianza">…</p>
+      <p id="confianza-detalle" class="pequeno"></p>
+      <p class="pequeno">Úselo como una señal más, junto con su experiencia y la información del distrito de riego.
+        El aviso se actualiza cada mes.</p>
+    </section>
+
+    <!-- 5. Técnico -->
+    <details class="bloque tecnico">
+      <summary><h2>Información técnica</h2><span class="pequeno">Para técnicos, evaluadores y el distrito de riego</span></summary>
+
+      <h3 class="subtitulo">Estado del pronóstico</h3>
+      <p id="alerta-texto"></p>
+      <div class="dos-fuentes">
+        <div class="fuente-pronostico">
+          <h4>LSTM de lluvia mínima (modelo del proyecto)</h4>
+          <p id="red-estado" class="valor-grande">…</p>
+          <p id="red-detalle" class="pequeno"></p>
+        </div>
+        <div class="fuente-pronostico">
+          <h4>Regla simple (persistencia)</h4>
+          <p id="pers-estado" class="valor-grande">…</p>
+          <p class="pequeno">Supone que el mes entrante seguirá igual que el actual. Es la vara con la que se miden los modelos.</p>
+        </div>
+      </div>
+
+      <h3 class="subtitulo" id="indicadores-titulo">Indicadores del último mes</h3>
+      <div class="tarjetas" id="tarjetas"></div>
+
+      <div class="titulo-con-controles subtitulo">
+        <h3>Índice de sequía (SPI-3)</h3>
+        <div class="segmentos" role="group" aria-label="Periodo">
+          <button data-anios="5">5 años</button>
+          <button data-anios="10" class="activo">10 años</button>
+          <button data-anios="30">30 años</button>
+        </div>
+      </div>
+      <p class="pequeno">Por debajo de −1 (franja roja) el mes está en sequía. Los huecos son meses sin dato.</p>
+      <div class="grafica" id="grafica-historico"></div>
+
+      <h3 class="subtitulo">Desempeño en <span id="meses-evaluados">…</span> meses de prueba</h3>
+      <div class="tabla-desplazable">
+        <table>
+          <thead>
+            <tr><th>Modelo</th><th>Recall</th><th>Precision</th><th>F1</th><th>AUC</th></tr>
+          </thead>
+          <tbody id="tabla-metricas"></tbody>
+        </table>
+      </div>
+      <p class="nota" id="nota-honesta"></p>
+
+      <h3 class="subtitulo">Probabilidad emitida frente a lo observado</h3>
+      <p class="pequeno">Azul: probabilidad de la LSTM un mes antes. Gris: probabilidad por conteo de años.
+        Línea punteada: aviso desde 40 %. Puntos rojos: meses que terminaron en sequía.</p>
+      <div class="grafica" id="grafica-validacion"></div>
+
+      <div class="consulta">
+        <label for="mes-consulta">¿Qué habría dicho el sistema en…?</label>
+        <select id="mes-consulta"></select>
+        <div id="resultado-consulta" class="resultado-consulta"></div>
+      </div>
+    </details>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Datos de lluvia de la estación CHICORAL del IDEAM y del fenómeno de El Niño de la NOAA.</p>
+      <p>Proyecto de grado, Ingeniería de Sistemas, Universidad Distrital Francisco José de Caldas.
+        Las recomendaciones son generales y no reemplazan la asistencia técnica.</p>
+      <p class="pequeno" id="generado"></p>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
