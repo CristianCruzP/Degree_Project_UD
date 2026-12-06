@@ -1,0 +1,14 @@
+archivo,columna,unidad,descripcion
+precipitacion_chicoral_diaria.csv,fecha,fecha,Día calendario
+precipitacion_chicoral_diaria.csv,precipitacion_mm,mm,Lluvia acumulada del día
+precipitacion_chicoral_diaria.csv,nivel_aprobacion,texto,"Revisión del IDEAM: Definitivo, Preliminar o En revisión"
+precipitacion_chicoral_mensual.csv,fecha,fecha,Primer día del mes
+precipitacion_chicoral_mensual.csv,precipitacion_mm,mm,Lluvia del mes: suma diaria o total oficial
+precipitacion_chicoral_mensual.csv,origen,texto,"diaria, oficial o sin dato"
+precipitacion_chicoral_mensual.csv,dias_registrados,días,Días con dato usados en la suma
+temperatura_chicoral_diaria.csv,tmax,°C,Temperatura máxima del día
+temperatura_chicoral_diaria.csv,tmin,°C,Temperatura mínima del día
+temperatura_chicoral_mensual.csv,tmax_media,°C,Promedio mensual de la máxima diaria
+temperatura_chicoral_mensual.csv,tmin_media,°C,Promedio mensual de la mínima diaria
+oni_mensual.csv,oni,°C,Anomalía de temperatura del Pacífico (Niño 3.4)
+precipitacion_chicoral_mensual_registro_completo.csv,precipitacion_mm,mm,"Igual que la mensual, pero desde 1965: solo se usa para justificar la ventana de trabajo"
